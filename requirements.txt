@@ -1,0 +1,4 @@
+# Requirements for Python Slot Machine - Beginner Version
+# No external libraries required, only built-in Python modules
+
+python>=3.8
